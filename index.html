@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping</title>
+    <link rel="stylesheet" href="./Styles/Shopping.css">
+</head>
+
+<body>
+    <Hero-section>
+
+        <nav>
+            <div class="left-side">
+                <div class="logo">
+                    <img src="./Images/Logo.png" alt="Logo">
+                </div>
+                <div class="divider"></div>
+                <div class="nav-bar">
+                    <a href="#" class="active_link">Home</a>
+                    <a href="#">Books</a>
+                    <a href="#">About us</a>
+                    <a href="#">Contact us</a>
+
+                </div>
+            </div>
+            <div class="user-interaction">
+
+                <div class="icons">
+                    <div class="heart-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M4.24 12.25a4.2 4.2 0 0 1-1.24-3A4.25 4.25 0 0 1 7.25 5c1.58 0 2.96.86 3.69 2.14h1.12A4.24 4.24 0 0 1 15.75 5A4.25 4.25 0 0 1 20 9.25c0 1.17-.5 2.25-1.24 3L11.5 19.5zm15.22.71C20.41 12 21 10.7 21 9.25A5.25 5.25 0 0 0 15.75 4c-1.75 0-3.3.85-4.25 2.17A5.22 5.22 0 0 0 7.25 4A5.25 5.25 0 0 0 2 9.25c0 1.45.59 2.75 1.54 3.71l7.96 7.96z" />
+                        </svg>
+                        <div class="counter">
+                            12
+                        </div>
+                    </div>
+                    <div class="cart-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M17 18a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2M1 2h3.27l.94 2H20a1 1 0 0 1 1 1c0 .17-.05.34-.12.5l-3.58 6.47c-.34.61-1 1.03-1.75 1.03H8.1l-.9 1.63l-.03.12a.25.25 0 0 0 .25.25H19v2H7a2 2 0 0 1-2-2c0-.35.09-.68.24-.96l1.36-2.45L3 4H1zm6 16a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2m9-7l2.78-5H6.14l2.36 5z" />
+                        </svg>
+                        <div class="counter">
+                            10
+                        </div>
+                    </div>
+
+                </div>
+                <div class="user-info">
+                    <div class="user-image">
+                        <img src="./Images/User-image.png" alt="User-image">
+                        <div class="outer-circle">
+                            <div class="circle"></div>
+                        </div>
+
+
+                    </div>
+                    <div class="user-informatiom">
+                        <div class="name">
+                            John Smith
+                        </div>
+                        <div class="gmail">
+                            Johnsmith@gmail.com </div>
+                    </div>
+                    <div class="arrow">
+                        <img src="./Images/User-info-arrow.png" alt="Arrow">
+                    </div>
+                </div>
+            </div>
+
+        </nav>
+
+        <header>
+            <div class="header-container">
+                <h3>Discover Your Next Great Read!</h3>
+                <h4>Browse our extensive collection of books and find your next favorite title.</h4>
+            </div>
+
+            <div class="search-container">
+                <form action="#">
+                    <input type="text" placeholder="Search" class="search-input">
+                    <button type="button" class="mic-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M12 14q-1.25 0-2.125-.875T9 11V5q0-1.25.875-2.125T12 2t2.125.875T15 5v6q0 1.25-.875 2.125T12 14m-1 6v-2.075q-2.3-.325-3.937-1.95t-1.988-3.95q-.05-.425.225-.725T6 11t.713.288T7.1 12q.35 1.75 1.738 2.875T12 16q1.8 0 3.175-1.137T16.9 12q.1-.425.388-.712T18 11t.7.3t.225.725q-.35 2.275-1.975 3.925T13 17.925V20q0 .425-.288.713T12 21t-.712-.288T11 20" />
+                        </svg>
+                    </button>
+                    <button type="submit" class="search-button">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M9.539 15.23q-2.398 0-4.065-1.666Q3.808 11.899 3.808 9.5t1.666-4.065T9.539 3.77t4.064 1.666T15.269 9.5q0 1.042-.369 2.017t-.97 1.668l5.909 5.907q.14.14.15.345q.009.203-.15.363q-.16.16-.354.16t-.354-.16l-5.908-5.908q-.75.639-1.725.989t-1.96.35m0-1q1.99 0 3.361-1.37q1.37-1.37 1.37-3.361T12.9 6.14T9.54 4.77q-1.991 0-3.361 1.37T4.808 9.5t1.37 3.36t3.36 1.37" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+
+
+            <div class="layer"></div>
+        </header>
+
+    </Hero-section>
+
+    <div class="services-section">
+        <div class="childs">
+            <div class="icon-1">
+                <img src="./Images/Section-1-image.png" alt="">
+            </div>
+            <h3>Fast & Reliable Shipping</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris et ultricies est. Aliquam in justo
+                varius, sagittis neque ut, malesuada leo.</p>
+        </div>
+        <div class="childs">
+            <div class="icon-1">
+                <img src="./Images/Section-2-image.png" alt="">
+            </div>
+            <h3>Secure Payment</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris et ultricies est. Aliquam in justo
+                varius, sagittis neque ut, malesuada leo.</p>
+        </div>
+        <div class="childs">
+            <div class="icon-1">
+                <img src="./Images/Section-3-image.png" alt="">
+            </div>
+            <h3>Easy Returns</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris et ultricies est. Aliquam in justo
+                varius, sagittis neque ut, malesuada leo.</p>
+        </div>
+        <div class="childs">
+            <div class="icon-1">
+                <img src="./Images/Section-4-image.png" alt="">
+            </div>
+            <h3>24/7 Customer Support</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris et ultricies est. Aliquam in justo
+                varius, sagittis neque ut, malesuada leo.</p>
+        </div>
+
+    </div>
+
+    <div class="shop-service">
+        <div class="inner-layer">
+            <h3>Best Seller</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris et ultricies est. Aliquam in justo
+                varius,
+                sagittis neque ut, malesuada leo.</p>
+            <img src="./Images/Shop-service-image.png" alt="Books Samples">
+            <div class="show-now-button">
+                <button>Shop now</button>
+            </div>
+        </div>
+
+
+    </div>
+
+    <div class="recommed-container">
+        <div class="recommed-section">
+            <div class="header-contanier">
+                <h3>Recomended For You</h3>
+            </div>
+            <div class="cards-container">
+                <div class="cart-1_container">
+                    <div class="card-1">
+                        <div class="image-side">
+                            <img src="./Images/recommed-section-image.png" alt="Rich-dad">
+                        </div>
+
+                        <div class="right-side">
+                            <div class="top-side">
+                                <h3>Rich Dad And Poor Dad</h3>
+                                <h4> <span>Author:</span> Robert T. Kiyosanki</h4>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris et ultricies est.
+                                    Aliquam
+                                    in
+                                    justo varius, sagittis neque ut, malesuada leo. Aliquam in justo varius, Aliquam in
+                                    justo
+                                    varius,</p>
+                            </div>
+                            <div class="bottom-side">
+                                <div class="topp-side">
+                                    <div class="leftt-side">
+                                        <div class="review">
+                                            <img src="./Images/review-image.png" alt="Review">
+                                        </div>
+                                        <div class="rate"> <span>Rate:</span>4.2</div>
+                                    </div>
+                                    <div class="rightt-side">
+
+                                        <div class="price">$30.00</div>
+                                    </div>
+                                </div>
+                                <div class="bottomm-side">
+                                    <div class="cart-button">
+                                        <button>
+                                            <div class="text">Add To Cart</div>
+                                            <div class="cart-icon-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                    viewBox="0 0 24 24">
+                                                    <path fill="currentColor"
+                                                        d="M17 18a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2M1 2h3.27l.94 2H20a1 1 0 0 1 1 1c0 .17-.05.34-.12.5l-3.58 6.47c-.34.61-1 1.03-1.75 1.03H8.1l-.9 1.63l-.03.12a.25.25 0 0 0 .25.25H19v2H7a2 2 0 0 1-2-2c0-.35.09-.68.24-.96l1.36-2.45L3 4H1zm6 16a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2m9-7l2.78-5H6.14l2.36 5z" />
+                                                </svg>
+                                            </div>
+                                        </button>
+                                    </div>
+                                    <div class="favorite-icon">
+                                        <img src="./Images/favorite-icon.png" alt="">
+
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cart-1_container">
+                    <div class="card-1">
+                        <div class="image-side">
+                            <img src="./Images/recommed-section-image_2.png" alt="Rich-dad">
+                        </div>
+
+                        <div class="right-side">
+                            <div class="top-side">
+                                <h3>The Design Of Books</h3>
+                                <h4> <span>Author:</span> Debbie Berne</h4>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris et ultricies est.
+                                    Aliquam
+                                    in
+                                    justo varius, sagittis neque ut, malesuada leo. Aliquam in justo varius, Aliquam in
+                                    justo
+                                    varius,</p>
+                            </div>
+                            <div class="bottom-side">
+                                <div class="topp-side">
+                                    <div class="leftt-side">
+                                        <div class="review">
+                                            <img src="./Images/review-image.png" alt="Review">
+                                        </div>
+                                        <div class="rate"> <span>Rate:</span>4.2</div>
+                                    </div>
+                                    <div class="rightt-side">
+
+                                        <div class="price">$40.00</div>
+                                    </div>
+                                </div>
+                                <div class="bottomm-side">
+                                    <div class="cart-button">
+                                        <button>
+                                            <div class="text">Add To Cart</div>
+                                            <div class="cart-icon-2">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                    viewBox="0 0 24 24">
+                                                    <path fill="currentColor"
+                                                        d="M17 18a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2M1 2h3.27l.94 2H20a1 1 0 0 1 1 1c0 .17-.05.34-.12.5l-3.58 6.47c-.34.61-1 1.03-1.75 1.03H8.1l-.9 1.63l-.03.12a.25.25 0 0 0 .25.25H19v2H7a2 2 0 0 1-2-2c0-.35.09-.68.24-.96l1.36-2.45L3 4H1zm6 16a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2m9-7l2.78-5H6.14l2.36 5z" />
+                                                </svg>
+                                            </div>
+                                        </button>
+                                    </div>
+                                    <div class="favorite-icon">
+                                        <img src="./Images/favorite-icon.png" alt="">
+
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <div class="flash-sale-section">
+        <div class="top-section">
+            <div class="left-section">
+                <h3>Flash Sale</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris et ultricies est. Aliquam in justo
+                    varius, sagittis neque ut, malesuada leo.</p>
+            </div>
+            <div class="right-section">
+                <div class="timer-container">
+                    <div class="progress-bar"></div>
+                    <div class="inner-circle">
+                        <div class="time-text">30:00:00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bottom-section">
+            <div class="cards-container">
+                <div class="card-1">
+                    <div class="left-section">
+                        <img src="./Images/recommed-section-image.png" alt="">
+                    </div>
+                    <div class="right-side">
+                        <div class="top-side">
+                            <h3>Rich Dad And Poor Dad</h3>
+                            <h4> <span>Author:</span> Robert T. Kiyosanki</h4>
+                        </div>
+                        <div class="middle-side">
+                            <div class="review">
+                                <img src="./Images/review-image.png" alt="Review">
+                            </div>
+                            <div class="rate"> <span>Rate:</span>4.2</div>
+
+                        </div>
+                        <div class="last-side">
+                            <div class="old-price">$45.00</div>
+                            <div class="new-price">$30.00</div>
+                        </div>
+                        <div class="bar-contanier">
+                            <div class="bar">
+                                <img src="./Images/bar.png" alt="Bar">
+                            </div>
+                            <div class="text">4 books left</div>
+                        </div>
+                        <div class="cart-button">
+                            <button>
+                                <div class="cart-icon-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                        <path fill="currentColor"
+                                            d="M17 18a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2M1 2h3.27l.94 2H20a1 1 0 0 1 1 1c0 .17-.05.34-.12.5l-3.58 6.47c-.34.61-1 1.03-1.75 1.03H8.1l-.9 1.63l-.03.12a.25.25 0 0 0 .25.25H19v2H7a2 2 0 0 1-2-2c0-.35.09-.68.24-.96l1.36-2.45L3 4H1zm6 16a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2m9-7l2.78-5H6.14l2.36 5z" />
+                                    </svg>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-1">
+                    <div class="left-section">
+                        <img src="./Images/recommed-section-image.png" alt="">
+                    </div>
+                    <div class="right-side">
+                        <div class="top-side">
+                            <h3>Rich Dad And Poor Dad</h3>
+                            <h4> <span>Author:</span> Robert T. Kiyosanki</h4>
+                        </div>
+                        <div class="middle-side">
+                            <div class="review">
+                                <img src="./Images/review-image.png" alt="Review">
+                            </div>
+                            <div class="rate"> <span>Rate:</span>4.2</div>
+
+                        </div>
+                        <div class="last-side">
+                            <div class="old-price">$45.00</div>
+                            <div class="new-price">$30.00</div>
+                        </div>
+                        <div class="bar-contanier">
+                            <div class="bar">
+                                <img src="./Images/bar.png" alt="Bar">
+                            </div>
+                            <div class="text">4 books left</div>
+                        </div>
+                        <div class="cart-button">
+                            <button>
+                                <div class="cart-icon-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                        <path fill="currentColor"
+                                            d="M17 18a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2M1 2h3.27l.94 2H20a1 1 0 0 1 1 1c0 .17-.05.34-.12.5l-3.58 6.47c-.34.61-1 1.03-1.75 1.03H8.1l-.9 1.63l-.03.12a.25.25 0 0 0 .25.25H19v2H7a2 2 0 0 1-2-2c0-.35.09-.68.24-.96l1.36-2.45L3 4H1zm6 16a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2c0-1.11.89-2 2-2m9-7l2.78-5H6.14l2.36 5z" />
+                                    </svg>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="footer-container">
+        <footer>
+
+            <div class="column1">
+                <div class="footer-logo">
+                    <img src="./Images/Footor-logo.png" alt="Logo">
+                </div>
+                <div class="social-media-icons">
+                    <div class="youtube">
+                        <div class="outer-layer">
+                            <div class="inner-layer">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <g fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path fill="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                            d="m14 12l-3.5 2v-4z" />
+                                        <path
+                                            d="M2 12.708v-1.416c0-2.895 0-4.343.905-5.274c.906-.932 2.332-.972 5.183-1.053C9.438 4.927 10.818 4.9 12 4.9s2.561.027 3.912.065c2.851.081 4.277.121 5.182 1.053S22 8.398 22 11.292v1.415c0 2.896 0 4.343-.905 5.275c-.906.931-2.331.972-5.183 1.052c-1.35.039-2.73.066-3.912.066s-2.561-.027-3.912-.066c-2.851-.08-4.277-.12-5.183-1.052S2 15.602 2 12.708Z" />
+                                    </g>
+                                </svg>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="linkedin">
+                        <div class="outer-layer">
+                            <div class="inner-layer">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="M12.001 9.55c.917-.937 2.111-1.55 3.5-1.55a5.5 5.5 0 0 1 5.5 5.5V21h-2v-7.5a3.5 3.5 0 1 0-7 0V21h-2V8.5h2zm-7-3.05a1.5 1.5 0 1 1 0-3a1.5 1.5 0 0 1 0 3m-1 2h2V21h-2z" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="instagram">
+                        <div class="outer-layer">
+                            <div class="inner-layer">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <g fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M12 16a4 4 0 1 0 0-8a4 4 0 0 0 0 8" />
+                                        <path
+                                            d="M3 16V8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5Z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="m17.5 6.51l.01-.011" />
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="facebook">
+                        <div class="outer-layer">
+                            <div class="inner-layer">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="M13 9h4.5l-.5 2h-4v9h-2v-9H7V9h4V7.128c0-1.783.186-2.43.534-3.082a3.64 3.64 0 0 1 1.512-1.512C13.698 2.186 14.345 2 16.128 2q.784 0 1.372.15V4h-1.372c-1.324 0-1.727.078-2.139.298a1.63 1.63 0 0 0-.691.692c-.22.411-.298.814-.298 2.138z" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="whatsapp">
+                        <div class="outer-layer">
+                            <div class="inner-layer">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2c-5.46 0-9.91 4.45-9.91 9.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91c0-2.65-1.03-5.14-2.9-7.01m-7.01 15.24c-1.48 0-2.93-.4-4.2-1.15l-.3-.18l-3.12.82l.83-3.04l-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24c2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c.02 4.54-3.68 8.23-8.22 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81c-.23-.08-.39-.12-.56.12c-.17.25-.64.81-.78.97c-.14.17-.29.19-.54.06c-.25-.12-1.05-.39-1.99-1.23c-.74-.66-1.23-1.47-1.38-1.72c-.14-.25-.02-.38.11-.51c.11-.11.25-.29.37-.43s.17-.25.25-.41c.08-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31c-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74c.59.26 1.05.41 1.41.52c.59.19 1.13.16 1.56.1c.48-.07 1.47-.6 1.67-1.18c.21-.58.21-1.07.14-1.18s-.22-.16-.47-.28" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="column2">
+                <h2>Books</h2>
+                <h3>Books</h3>
+                <h3>Books</h3>
+                <h3>Books</h3>
+            </div>
+            <div class="column3">
+                <h2>About Us</h2>
+                <h3>About Us</h3>
+                <h3>About Us</h3>
+                <h3>About Us</h3>
+            </div>
+            <div class="column4">
+                <h2>Contact Us</h2>
+                <div class="contact-us-section">
+                    <div class="icons">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                d="M19.506 7.96A16.03 16.03 0 0 1 7.96 19.506C5.819 20.051 4 18.21 4 16v-1c0-.552.449-.995.998-1.05a10 10 0 0 0 2.656-.639l1.52 1.52a12.05 12.05 0 0 0 5.657-5.657l-1.52-1.52a10 10 0 0 0 .64-2.656C14.005 4.448 14.448 4 15 4h1c2.21 0 4.051 1.819 3.506 3.96"
+                                stroke-width="1" />
+                        </svg>
+
+                    </div>
+                    <div class="text">+20 123456789</div>
+                </div>
+                <div class="contact-us-section">
+                    <div class="icons">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="currentColor" fill-opacity="0" d="M12 11l-8 -5h16l-8 5Z">
+                                <animate fill="freeze" attributeName="fill-opacity" begin="0.8s" dur="0.5s"
+                                    values="0;1" />
+                            </path>
+                            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-width="2">
+                                <path stroke-dasharray="64" stroke-dashoffset="64"
+                                    d="M4 5h16c0.55 0 1 0.45 1 1v12c0 0.55 -0.45 1 -1 1h-16c-0.55 0 -1 -0.45 -1 -1v-12c0 -0.55 0.45 -1 1 -1Z">
+                                    <animate fill="freeze" attributeName="stroke-dashoffset" dur="0.6s" values="64;0" />
+                                </path>
+                                <path stroke-dasharray="24" stroke-dashoffset="24" d="M3 6.5l9 5.5l9 -5.5">
+                                    <animate fill="freeze" attributeName="stroke-dashoffset" begin="0.6s" dur="0.2s"
+                                        values="24;0" />
+                                </path>
+                            </g>
+                        </svg>
+
+                    </div>
+                    <div class="text">example@gmail.com</div>
+                </div>
+                <div class="contact-us-section">
+                    <div class="icons">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-miterlimit="10" stroke-width="1.5"
+                                d="M12 6v5.8a.2.2 0 0 1-.2.2H8m14 0c0 5.523-4.477 10-10 10S2 17.523 2 12S6.477 2 12 2s10 4.477 10 10" />
+                        </svg>
+                    </div>
+                    <div class="text">09:00 AM to 10:00PM</div>
+                </div>
+
+            </div>
+
+        </footer>
+
+        <div class="last-part">
+            <div class="line"></div>
+            <div class="der">
+                <p>(&lt;Developed By&gt; EraaSoft &lt;All Copy Rights Reserved @2024&gt;)</p>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+</body>
+
+</html>
